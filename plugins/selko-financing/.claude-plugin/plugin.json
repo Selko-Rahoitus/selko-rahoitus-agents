@@ -8,12 +8,22 @@
     "url": "https://www.selkorahoitus.fi"
   },
   "homepage": "https://www.selkorahoitus.fi",
-  "keywords": ["finance", "business-loan", "finland", "invoice", "cash-flow"],
+  "repository": "https://github.com/Selko-Rahoitus/selko-agents",
+  "license": "MIT",
+  "keywords": [
+    "finance",
+    "business-loan",
+    "finland",
+    "invoice",
+    "cash-flow"
+  ],
   "documentationUrl": "https://docs.selkorahoitus.fi",
   "supportUrl": "https://www.selkorahoitus.fi/yhteystiedot",
   "privacyPolicyUrl": "https://www.selkorahoitus.fi/tietosuoja",
   "termsOfServiceUrl": "https://www.selkorahoitus.fi/kayttoehdot",
   "network": {
-    "hosts": ["api.selkorahoitus.fi"]
+    "hosts": [
+      "api.selkorahoitus.fi"
+    ]
   }
 }
