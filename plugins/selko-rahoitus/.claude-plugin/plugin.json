@@ -1,14 +1,14 @@
 {
-  "name": "selko-financing",
+  "name": "selko-rahoitus",
   "displayName": "Selko Rahoitus",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Selko Rahoitus's free business financing tools for Finnish companies: a business loan's cost and effective annual rate, late payment interest on an unpaid invoice, and a monthly cash flow forecast. No sign-in.",
   "author": {
     "name": "Selko Rahoitus",
     "url": "https://www.selkorahoitus.fi"
   },
   "homepage": "https://www.selkorahoitus.fi",
-  "repository": "https://github.com/Selko-Rahoitus/selko-agents",
+  "repository": "https://github.com/Selko-Rahoitus/selko-rahoitus-agents",
   "license": "MIT",
   "keywords": [
     "finance",

@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "selko": {
+    "selko-rahoitus": {
       "type": "http",
       "url": "https://api.selkorahoitus.fi/mcp/applicant"
     }

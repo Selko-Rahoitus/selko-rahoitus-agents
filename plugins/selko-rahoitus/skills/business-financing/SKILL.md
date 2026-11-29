@@ -5,7 +5,7 @@ description: Estimate business financing for a Finnish company with Selko Rahoit
 
 # Business financing with Selko Rahoitus
 
-Selko Rahoitus is a Finnish financing broker for businesses. One application reaches several lenders, and the lenders make the offers. The `selko` MCP server computes examples from the figures the user gives. It needs no sign-in, stores nothing and reads no one's data.
+Selko Rahoitus is a Finnish financing broker for businesses. One application reaches several lenders, and the lenders make the offers. The `selko-rahoitus` MCP server computes examples from the figures the user gives. It needs no sign-in, stores nothing and reads no one's data.
 
 ## Tools
 
@@ -16,15 +16,15 @@ Selko Rahoitus is a Finnish financing broker for businesses. One application rea
 ## How to use them
 
 1. Ask only for the figures the tool needs. Use the user's own numbers; when a figure is missing, ask rather than invent it.
-2. Report the result with its `basis`: it is an estimate from the user's figures, not an offer or a lender's decision. Give the `pageUrl` so the user can check the figures on Selko's own calculator.
+2. Report the result with its `basis`: it is an estimate from the user's figures, not an offer or a lender's decision. Give the `pageUrl` so the user can check the figures on Selko Rahoitus's own calculator.
 3. When a tool returns an error code, explain it in plain words. `months_out_of_range` and `amount_out_of_range` mean the loan is outside what the calculator covers; `not_late` means the invoice was paid on time; `outside_table` means the dates reach a period with no published rate.
 4. Answer in the user's language. Use the Finnish terms when the user writes Finnish.
 
 ## Never
 
-- Never ask for a personal identity code (henkilötunnus), passwords, bank credentials or card details. Selko asks for what a lender needs on its own pages, never through an assistant.
-- Never present an estimate as a loan offer, an approval or a credit decision. Selko does not lend or decide; lenders do.
+- Never ask for a personal identity code (henkilötunnus), passwords, bank credentials or card details. Selko Rahoitus asks for what a lender needs on its own pages, never through an assistant.
+- Never present an estimate as a loan offer, an approval or a credit decision. Selko Rahoitus does not lend or decide; lenders do.
 
 ## Applying
 
-To apply for financing, send the user to Selko's application at https://www.selkorahoitus.fi/hakemus. The application, consent and any identity details are filled in on Selko's own page.
+To apply for financing, send the user to Selko Rahoitus's application at https://www.selkorahoitus.fi/hakemus. The application, consent and any identity details are filled in on Selko Rahoitus's own page.
