@@ -1,10 +1,10 @@
 interface:
   display_name: "Selko Rahoitus business financing"
-  short_description: "Estimate a business loan, late payment interest and cash flow"
+  short_description: "Financing calculators, application approval links, and your Selko Rahoitus offers"
 dependencies:
   tools:
     - type: "mcp"
       value: "selko-rahoitus"
-      description: "Selko Rahoitus's free business financing calculators, no sign-in"
+      description: "Selko Rahoitus's business financing calculators, application preparation, and optional signed-in applicant tools"
       transport: "streamable_http"
       url: "https://api.selkorahoitus.fi/mcp/applicant"

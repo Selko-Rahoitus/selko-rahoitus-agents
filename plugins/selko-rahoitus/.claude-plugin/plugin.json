@@ -1,8 +1,8 @@
 {
   "name": "selko-rahoitus",
   "displayName": "Selko Rahoitus",
-  "version": "0.1.1",
-  "description": "Selko Rahoitus's free business financing tools for Finnish companies: a business loan's cost and effective annual rate, late payment interest on an unpaid invoice, and a monthly cash flow forecast. No sign-in.",
+  "version": "0.2.0",
+  "description": "Selko Rahoitus's business financing tools for Finnish companies: free calculators for business loans, late payment interest and cash flow, application preparation with browser approval on Selko Rahoitus's page, and optional signed-in reads of your own applications and lender offers.",
   "author": {
     "name": "Selko Rahoitus",
     "url": "https://www.selkorahoitus.fi"
@@ -17,7 +17,7 @@
     "invoice",
     "cash-flow"
   ],
-  "documentationUrl": "https://docs.selkorahoitus.fi",
+  "documentationUrl": "https://docs.selkorahoitus.fi/en/agentit/yhdista-oma-avustaja",
   "supportUrl": "https://www.selkorahoitus.fi/yhteystiedot",
   "privacyPolicyUrl": "https://www.selkorahoitus.fi/tietosuoja",
   "termsOfServiceUrl": "https://www.selkorahoitus.fi/kayttoehdot",
