@@ -7,12 +7,21 @@ const failures = [];
 const fail = (message) => failures.push(message);
 const json = (path) => JSON.parse(readFileSync(join(root, path), "utf8"));
 
+function proseWordCount(markdown) {
+  const withoutFences = markdown.replace(/```[\s\S]*?```/g, " ");
+  return (withoutFences.match(/[A-Za-zÅÄÖåäö0-9]+/g) ?? []).length;
+}
+
 const marketplace = json(".claude-plugin/marketplace.json");
 for (const entry of marketplace.plugins) {
   const dir = entry.source.replace(/^\.\//, "");
   const manifest = json(join(dir, ".claude-plugin/plugin.json"));
   if (manifest.name !== entry.name) fail(`${dir}: manifest name ${manifest.name} differs from marketplace entry ${entry.name}`);
   if (!/^\d+\.\d+\.\d+$/.test(manifest.version ?? "")) fail(`${dir}: version must be x.y.z`);
+
+  const readmePath = join(root, dir, "README.md");
+  if (!existsSync(readmePath)) fail(`${dir}/README.md: missing (required by Anthropic directory validation)`);
+  else if (proseWordCount(readFileSync(readmePath, "utf8")) < 40) fail(`${dir}/README.md: must contain at least 40 words outside code blocks`);
 
   const servers = json(join(dir, ".mcp.json")).mcpServers;
   for (const [name, server] of Object.entries(servers)) {
@@ -36,7 +45,8 @@ for (const entry of marketplace.plugins) {
     const codex = readFileSync(join(skillsDir, skill, "agents/openai.yaml"), "utf8");
     if (!codex.includes(`url: "${SERVER}"`)) fail(`${skill}: agents/openai.yaml must name ${SERVER}`);
     for (const url of text.match(/https:\/\/[^\s)]+/g) ?? []) {
-      if (!/^https:\/\/(www|api|docs)\.selkorahoitus\.fi(\/|$)/.test(url)) fail(`${skill}: unexpected URL ${url}`);
+      const clean = url.replace(/[.,;:]+$/, "");
+      if (!/^https:\/\/(www|api|docs)\.selkorahoitus\.fi(\/|$)/.test(clean)) fail(`${skill}: unexpected URL ${clean}`);
     }
   }
 }
