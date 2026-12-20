@@ -4,12 +4,12 @@
     "name": "Selko Rahoitus",
     "url": "https://www.selkorahoitus.fi"
   },
-  "description": "Selko Rahoitus tools for AI agents: business financing estimates for Finnish companies.",
+  "description": "Selko Rahoitus tools for AI agents: business financing calculators, application preparation, and connected applicant views for Finnish companies.",
   "plugins": [
     {
       "name": "selko-rahoitus",
       "source": "./plugins/selko-rahoitus",
-      "description": "Estimate a business loan, late payment interest and a cash flow forecast with Selko Rahoitus's free tools.",
+      "description": "Estimate a business loan, late payment interest and cash flow, prepare a financing application for browser approval, or read your own Selko Rahoitus applications and offers.",
       "category": "Finance"
     }
   ]
