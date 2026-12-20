@@ -20,10 +20,5 @@
   "documentationUrl": "https://docs.selkorahoitus.fi/en/agentit/yhdista-oma-avustaja",
   "supportUrl": "https://www.selkorahoitus.fi/yhteystiedot",
   "privacyPolicyUrl": "https://www.selkorahoitus.fi/tietosuoja",
-  "termsOfServiceUrl": "https://www.selkorahoitus.fi/kayttoehdot",
-  "network": {
-    "hosts": [
-      "api.selkorahoitus.fi"
-    ]
-  }
+  "termsOfServiceUrl": "https://www.selkorahoitus.fi/kayttoehdot"
 }
