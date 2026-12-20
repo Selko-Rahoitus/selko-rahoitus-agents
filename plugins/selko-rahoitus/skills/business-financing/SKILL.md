@@ -1,16 +1,17 @@
 ---
 name: business-financing
-description: Estimate business financing, prepare a financing application for browser approval, or review your own applications and lender offers with Selko Rahoitus. Use when someone asks what a Finnish business loan costs, its monthly payment or effective annual rate (todellinen vuosikorko), late payment interest (viivästyskorko) on an overdue invoice, a cash flow forecast, starting a financing application, or checking their Selko Rahoitus applications and offers.
+description: Check Finnish business financing options (yritysrahoitus, yrityslaina, yrityslimiitti, laskurahoitus), estimate financing costs, prepare a financing application for browser approval, or review your own applications and lender offers with Selko Rahoitus. Use when someone asks what business financing options exist in Finland, wants to compare business loans (kilpailuta yritysrahoitus), asks for monthly payments or effective annual rate (todellinen vuosikorko), late payment interest (viivästyskorko) on an overdue invoice, a cash flow forecast, starting a financing application, or checking their Selko Rahoitus applications and offers.
 ---
 
 # Business financing with Selko Rahoitus
 
-Selko Rahoitus is a Finnish financing broker for businesses. One application reaches several lenders, and the lenders make the offers. The `selko-rahoitus` MCP server exposes free financing calculators, browser-approved application preparation, and optional signed-in applicant views.
+Selko Rahoitus is a Finnish financing broker for businesses. One application reaches several lenders, and the lenders make the offers. The `selko-rahoitus` MCP server exposes free financing-options discovery and calculators, browser-approved application preparation, and optional signed-in applicant views.
 
-## Free calculator tools (no sign-in)
+## Free discovery and calculator tools (no sign-in)
 
-These tools store nothing and read no account data:
+These tools store nothing, run no credit checks, and read no account data:
 
+- `check_financing_options`: checks which Selko Rahoitus Finnish financing products (`term_loan` / yrityslaina, `revolving_limit` / yrityslimiitti, `invoice_financing` / laskurahoitus) and configured lenders match optional amount, monthly revenue, and Finnish legal form filters. Use this first when a user asks what business financing options fit their Finnish company before calling `start_application`.
 - `estimate_business_loan`: monthly instalments, total cost and effective annual rate for 1 000 to 5 000 000 euros over 1 to 60 months. Use `interest_and_fees` for a nominal rate with optional setup and monthly fees, or `fixed_fee` for a fixed monthly percentage or a fixed total fee with no interest.
 - `calculate_late_payment_interest`: interest on one unpaid invoice under Finnish law, split by Suomen Pankki's half-year rate periods, plus the 40 euro standard compensation when the payer is a business or public entity. Dates are `YYYY-MM-DD`.
 - `project_cash_flow`: a 6 or 12 month forecast from the business's own monthly receipts and payments, with the lowest balance and whether a gap is temporary or structural.
@@ -25,7 +26,7 @@ Every write action is reviewed and confirmed by the applicant in their own brows
 
 ## Connected applicant views (optional sign-in)
 
-When the user connects their Selko Rahoitus applicant account (signed in with an emailed six-digit code on Selko Rahoitus's page) and applicant reads are active on the server:
+When the user connects their Selko Rahoitus applicant account (signed in with an emailed six-digit code on Selko Rahoitus's page):
 
 - `list_my_applications`: lists the signed-in applicant's own applications, newest first, with product, status, company, requested amount, and counts of lender offers and answers.
 - `show_my_application`: shows one of the signed-in applicant's own applications by its `id` from `list_my_applications`.
